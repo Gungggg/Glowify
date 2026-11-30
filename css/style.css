@@ -131,6 +131,27 @@ p {
 }
 
 .navbar-brand {
+    display: inline-flex;
+    align-items: center;
+}
+
+.brand-logo {
+    width: 150px;
+    height: 48px;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+.footer-logo {
+    width: 150px;
+    height: auto;
+    max-height: 55px;
+    object-fit: contain;
+    border-radius: 8px;
+    margin-bottom: 0.75rem;
+}
+
+.navbar-brand {
     display: flex;
     align-items: center;
     gap: 0.5rem;
