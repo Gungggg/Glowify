@@ -158,7 +158,19 @@ p {
 .navbar-brand {
     display: inline-flex;
     align-items: center;
+    gap: 0.6rem;
     flex-shrink: 0;
+}
+
+.brand-name {
+    font-size: 1.35rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+}
+
+.brand-name span {
+    color: var(--rose);
 }
 
 .brand-logo {
