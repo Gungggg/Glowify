@@ -776,6 +776,30 @@ p {
     line-height: 1.5;
 }
 
+.product-shop-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    margin-top: 1rem;
+    padding: 0.55rem 1rem;
+    border-radius: 20px;
+    background-color: #A34D68;
+    color: #fff;
+    font-size: 0.82rem;
+    font-weight: 600;
+    transition: background-color 0.25s ease, transform 0.25s ease;
+}
+
+.product-shop-link:hover {
+    background-color: #8a3d57;
+    transform: translateY(-2px);
+}
+
+.product-shop-link:focus-visible {
+    outline: 3px solid #754052;
+    outline-offset: 3px;
+}
+
 /* =============================================
    BEAUTY TIPS PAGE
    ============================================= */
