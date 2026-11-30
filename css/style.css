@@ -4,16 +4,16 @@
 
 :root {
     --rose: #A34D68;
-    --rose-dark: #7E3550;
+    --rose-dark: #754052;
     --rose-soft: #F8E7EB;
-    --rose-tint: #FBF1F3;
-    --ink: #4A2E39;
-    --muted: #8A6B76;
-    --cream: #FFFBF8;
+    --rose-tint: #F8E7EB;
+    --ink: #754052;
+    --muted: rgba(117, 64, 82, 0.75);
+    --cream: #FFF8F4;
     --white: #FFFFFF;
-    --line: #F0DFE4;
+    --line: #F8E7EB;
     --radius: 16px;
-    --shadow: 0 12px 32px rgba(126, 53, 80, 0.07);
+    --shadow: 0 12px 32px rgba(117, 64, 82, 0.07);
     --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
 }
 
@@ -118,7 +118,7 @@ p {
 .btn-primary:hover {
     background-color: var(--rose-dark);
     transform: translateY(-2px);
-    box-shadow: 0 10px 24px rgba(126, 53, 80, 0.22);
+    box-shadow: 0 10px 24px rgba(117, 64, 82, 0.22);
 }
 
 .btn-outline {
@@ -142,7 +142,7 @@ p {
     position: sticky;
     top: 0;
     z-index: 100;
-    background-color: rgba(255, 251, 248, 0.88);
+    background-color: rgba(255, 248, 244, 0.92);
     backdrop-filter: blur(12px);
     border-bottom: 1px solid var(--line);
 }
@@ -308,7 +308,7 @@ p {
 .hero-title .highlight {
     display: inline-block;
     color: var(--rose);
-    background: linear-gradient(100deg, var(--rose) 20%, #C86C87 45%, var(--rose) 70%);
+    background: linear-gradient(100deg, var(--rose) 20%, #754052 45%, var(--rose) 70%);
     background-size: 220% auto;
     -webkit-background-clip: text;
     background-clip: text;
@@ -332,7 +332,7 @@ p {
 .features-strip {
     border-top: 1px solid var(--line);
     border-bottom: 1px solid var(--line);
-    background-color: rgba(255, 255, 255, 0.55);
+    background-color: rgba(255, 248, 244, 0.6);
 }
 
 .features-strip .container {
@@ -687,7 +687,7 @@ p {
 
 /* --- PRODUCT FINDER --- */
 .product-filter-section {
-    background-color: rgba(255, 255, 255, 0.7);
+    background-color: rgba(255, 248, 244, 0.75);
     border-top: 1px solid var(--line);
     border-bottom: 1px solid var(--line);
     padding: 1.35rem 0;
@@ -774,7 +774,7 @@ p {
 .product-img-wrap {
     position: relative;
     aspect-ratio: 1 / 1;
-    background-color: #FFF7F5;
+    background-color: #FFF8F4;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -802,7 +802,7 @@ p {
     position: absolute;
     top: 0.75rem;
     left: 0.75rem;
-    background-color: rgba(255, 255, 255, 0.92);
+    background-color: rgba(255, 248, 244, 0.94);
     color: var(--rose);
     border: 1px solid var(--line);
     padding: 0.18rem 0.6rem;
@@ -1179,7 +1179,7 @@ p {
 /* --- FOOTER --- */
 .footer {
     border-top: 1px solid var(--line);
-    background-color: rgba(255, 255, 255, 0.55);
+    background-color: rgba(255, 248, 244, 0.6);
     padding: 3rem 0 1.5rem;
 }
 
